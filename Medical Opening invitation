@@ -496,7 +496,7 @@
 
       <div class="owner-section reveal r6">
         <div class="owner-label">✦ Proprietor ✦</div>
-        <div class="owner-name">Mr. Dhiraj Balgonda Patil</div>
+        <div class="owner-name">Mr. Dhiraj Patil</div>
         <div class="phone-label">📞 Contact</div>
         <!-- ONLY CHANGE 2: Phone is now clickable -->
         <div class="phone-num"><a href="tel:+917030697772">7030697772</a></div>
